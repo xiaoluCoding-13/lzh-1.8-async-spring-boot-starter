@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.lzh.async.config.LzhAsyncTaskConfig,\
+com.lzh.async.properties.LzhAsyncTaskProperties

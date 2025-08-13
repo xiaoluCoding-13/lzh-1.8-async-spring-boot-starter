@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "name": "lzh.async-task",
+      "type": "com.lzh.async.properties.LzhAsyncTaskProperties",
+      "sourceType": "com.lzh.async.properties.LzhAsyncTaskProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "lzh.async-task.core-pool-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.lzh.async.properties.LzhAsyncTaskProperties",
+      "defaultValue": 10
+    },
+    {
+      "name": "lzh.async-task.keep-alive-time",
+      "type": "java.lang.Integer",
+      "sourceType": "com.lzh.async.properties.LzhAsyncTaskProperties",
+      "defaultValue": 10
+    },
+    {
+      "name": "lzh.async-task.max-pool-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.lzh.async.properties.LzhAsyncTaskProperties",
+      "defaultValue": 200
+    },
+    {
+      "name": "lzh.async-task.queue-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.lzh.async.properties.LzhAsyncTaskProperties",
+      "defaultValue": 10
+    },
+    {
+      "name": "lzh.async-task.thread-name-prefix",
+      "type": "java.lang.String",
+      "sourceType": "com.lzh.async.properties.LzhAsyncTaskProperties",
+      "defaultValue": "lzhExecutor"
+    }
+  ],
+  "hints": []
+}
